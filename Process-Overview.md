@@ -1,6 +1,6 @@
 The is a high level summary of VAGrENTs variant processing.
 
-1. Input variant lists is parsed one variant at a time
+1. Input variant list is parsed one variant at a time
 2. A [Variant](/cancerit/VAGrENT/wiki/Variant) object is instantiated
 3. The [Variant](/cancerit/VAGrENT/wiki/Variant) object is handed to an Annotator object
 4. The Annotator object queries a TranscriptSource object for a list of Transcripts potentially affected by the [Variant](/cancerit/VAGrENT/wiki/Variant)
