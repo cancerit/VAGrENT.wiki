@@ -2,7 +2,7 @@ This is the main generation script and should be the only one needed under stand
 
 ### Example
 
-`Admin_EnsemblReferenceFileGenerator.pl -sp Human -as GRCh38 -d homo_sapiens_core_91_38 -f ftp://ftp.ensembl.org/pub/release-91/fasta/homo_sapiens/cdna/ -o /path/to/output/directory`
+    Admin_EnsemblReferenceFileGenerator.pl -sp Human -as GRCh38 -d homo_sapiens_core_91_38 -f ftp://ftp.ensembl.org/pub/release-91/fasta/homo_sapiens/cdna/ -o /path/to/output/directory
 
 ### Parameters
 
@@ -38,3 +38,14 @@ This is the main generation script and should be the only one needed under stand
                                   This is the reference genome that your bam and vcf files will be mapped to
     
         --trans_list   (-tl)    List of preprepared transcript accessions, only these accesions will be included in the reference output>
+
+### Details
+
+There are 4 compulsory parameters
+
+* output directory
+* species
+* genome build
+* Ensembl database version
+
+After that you need to specify the actual ensembl data you want to use the build the reference data set.  You can do this in one of 2 ways, either by using an Ensembl FTP url for the cDNA fasta file directory (ie. ftp://ftp.ensembl.org/pub/release-XX/fasta/XXX_XXX/cdna/) or by using local paths for the 3 input files you've already downloaded.
