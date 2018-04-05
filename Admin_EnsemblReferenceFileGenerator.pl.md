@@ -1,0 +1,1 @@
+This is the main generation script and should be the only one needed under standard usage.
