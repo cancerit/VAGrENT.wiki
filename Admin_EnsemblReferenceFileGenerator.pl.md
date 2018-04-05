@@ -52,4 +52,10 @@ After that you need to specify the actual ensembl data you want to use the build
 
 Finally there are a few optional parameters which can have a significant impact on the content of the reference data produced.
 
+### CCDS
 
+For human and mouse configurations this allows you to specify a CCDS input file from NCBI, you'll need to download the appropriate CCDS2Sequence file from the NCBI's CCDS website.  (Go to https://www.ncbi.nlm.nih.gov/projects/CCDS and follow the link to their FTP site)
+
+### FAI
+
+Ensembl doesn't always use the same chromosome/contig names as the official genome release.  Human GRCh38 is a prime example, in the official GRC genome build chromosomes start with a chr prefix, but in the Ensembl annotation they don't (ie chr1 vs 1).  By supplying ...  
