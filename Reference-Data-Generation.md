@@ -7,7 +7,7 @@ These comprise of the cache file itself which contains the indexable transcript 
 There are 3 generation scripts, and one summerisation script.
 
 * [Admin_EnsemblReferenceFileGenerator.pl](/cancerit/VAGrENT/wiki/Admin_EnsemblReferenceFileGenerator.pl) - main wrapper script
-* [Admin_EnsemblTranscriptFilter.pl](/cancerit/VAGrENT/wiki/Admin_EnsemblReferenceFileGenerator.pl) - tool for filtering transcripts
+* [Admin_EnsemblTranscriptFilter.pl](/cancerit/VAGrENT/wiki/Admin_EnsemblTranscriptFilter.pl) - tool for filtering transcripts
 * Admin_CacheFileBuilder.pl - cache file generator
 * Admin_GeneRegionBedDumper.pl - generates bed summary files from the cache file
 
