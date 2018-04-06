@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 This page details the generation of the cache files VAGrENT uses to speed up annotation processing, this was written in relation to release v3.3.2
 
 These comprise of the cache file itself which contains the indexable transcript and exon coordinate data and meta data, and a fasta file of the transcript sequences.
