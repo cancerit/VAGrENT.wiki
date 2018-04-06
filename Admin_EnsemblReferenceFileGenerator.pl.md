@@ -58,4 +58,4 @@ For human and mouse configurations this allows you to specify a CCDS input file 
 
 ### FAI
 
-Ensembl doesn't always use the same chromosome/contig names as the official genome release.  Human GRCh38 is a prime example, in the official GRC genome build chromosomes start with a chr prefix, but in the Ensembl annotation they don't (ie chr1 vs 1).  By supplying ...  
+Ensembl doesn't always use the same chromosome/contig names as the official genome release.  Human GRCh38 is a prime example, in the official GRC genome build chromosomes start with a chr prefix, but in the Ensembl annotation they don't (ie chr1 vs 1).  By supplying the fasta index file (.fa.fai) for the reference genome your data will be mapped to, the reference generation code will attempt to change the Ensembl sequence names to match the .fai file.  
