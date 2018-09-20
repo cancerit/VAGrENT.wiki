@@ -34,7 +34,7 @@ This is the main generation script and should be the only one needed under stand
         
         --ccds         (-c)     (Recommended) The CCDS2Sequence file from the relevant CCDS release, see http://www.ncbi.nlm.nih.gov/CCDS
     
-        --fai          (-fai)   (Recommended) The samtools fasts index file (.fai) for your reference genome
+        --fai          (-fai)   (Recommended) The samtools fasta index file (.fai) for your reference genome
                                   This is the reference genome that your bam and vcf files will be mapped to
     
         --trans_list   (-tl)    List of preprepared transcript accessions, only these accesions will be included in the reference output>
