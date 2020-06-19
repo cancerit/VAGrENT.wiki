@@ -62,4 +62,4 @@ Ensembl doesn't always use the same chromosome/contig names as the official geno
 
 ### Trans_list
 
-If you want to produce the reference files that only contain a very specific subset of transcripts, you can provide a file containing a list of Ensembl transcript IDs. Very simple format, one ID per line with no whitespace.  
+If you want to produce the reference files that only contain a very specific subset of transcripts, you can provide a file containing a list of Ensembl transcript IDs. Very simple format, one ID per line with no whitespace.  NOTE: if the transcript accession numbers are not found in the Ensembl GFF3/GTF files it will produce an empty cache file and not throw an error.  If this happens unexpectedly, and the transcript list may have been moved between different operating systems, check your end-of-line characters.   
